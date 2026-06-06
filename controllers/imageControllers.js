@@ -98,6 +98,9 @@ async function pagination(req, res){
         })
     }
 }
+
+
+
 module.exports = {
     imageUpload , deleteImage, pagination
 }
